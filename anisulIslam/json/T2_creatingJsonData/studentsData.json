@@ -1,0 +1,50 @@
+// json beautifier link: https://codebeautify.org/jsonviewer
+
+{
+  "students": [
+    {
+      "name": "masunur",
+      "middleName": null,
+      "age": 31,
+      "cgpa": 3.5,
+      "isRegistered": true,
+      "languages": [
+        "Bangla",
+        "English",
+        "Hindi"
+      ],
+      "friends": [
+        {
+          "name": "pranto",
+          "age": 25
+        },
+        {
+          "name": "masunur",
+          "age": 31
+        }
+      ]
+    },
+    {
+      "name": "Abdullah",
+      "middleName": null,
+      "age": 34,
+      "cgpa": 3.9,
+      "isRegistered": false,
+      "languages": [
+        "Bangla",
+        "English",
+        "Hindi"
+      ],
+      "friends": [
+        {
+          "name": "Musaab",
+          "age": 23
+        },
+        {
+          "name": "Syed",
+          "age": 37
+        }
+      ]
+    }
+  ]
+}

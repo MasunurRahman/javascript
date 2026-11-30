@@ -1,0 +1,15 @@
+
+{
+    "friends" : [
+    {
+        "name": "pranto",
+        "age": 25
+    },
+
+    {
+        "name": "masunur",
+        "age": 31 
+    }
+
+    ]
+}
